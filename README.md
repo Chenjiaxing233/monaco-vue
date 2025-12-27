@@ -16,6 +16,7 @@ monaco-vue/
 ## 技术栈
 
 ### 前端
+
 - **框架**: Vue 3 + TypeScript
 - **构建工具**: Vite
 - **编辑器**: Monaco Editor
@@ -25,6 +26,7 @@ monaco-vue/
 - **代码服务**: monaco-languageclient + vscode-ws-jsonrpc
 
 ### 后端
+
 - **运行时**: Node.js + TypeScript
 - **框架**: Express
 - **包管理器**: pnpm
@@ -54,7 +56,7 @@ pnpm dev
 ## 功能特性
 
 - 在线代码编辑（基于 Monaco Editor）
-- 多人实时协同编辑
+- 多人实时协同编辑 TODO
 - 集成终端
 - WebContainer 文件系统
 - LSP 代码服务支持
